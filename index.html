@@ -1,0 +1,1616 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>شادی کا دعوت نامہ | ولیجہ بہار ❤️ احمد فیاض</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Noto+Nastaliq+Urdu:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --gold: #d4af37;
+  --gold-light: #f4e4a6;
+  --gold-dark: #b8960c;
+  --green-dark: #0d3d2b;
+  --green-main: #1a5c40;
+  --green-light: #2d7a5a;
+  --cream: #fefcf3;
+  --cream-dark: #f5f0e1;
+  --red: #8b1a32;
+  --orange: #d35400;
+  --orange-light: #e67e22;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  font-family: 'Noto Nastaliq Urdu', 'Amiri Quran', serif;
+  min-height: 100vh;
+  background: var(--green-dark);
+  direction: rtl;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ============ PAGE SYSTEM ============ */
+.page {
+  display: none;
+  min-height: 100vh;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.page.active {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  opacity: 1;
+}
+
+/* ============ BACKGROUND PATTERN ============ */
+.bg-pattern {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: 
+    radial-gradient(circle at 20% 30%, rgba(212, 175, 55, 0.08) 0%, transparent 40%),
+    radial-gradient(circle at 80% 70%, rgba(212, 175, 55, 0.06) 0%, transparent 40%),
+    linear-gradient(180deg, var(--green-dark) 0%, #0a2e20 50%, var(--green-dark) 100%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.islamic-pattern {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M40 10 L45 35 L70 40 L45 45 L40 70 L35 45 L10 40 L35 35 Z' fill='none' stroke='rgba(212,175,55,0.04)' stroke-width='1'/%3E%3C/svg%3E");
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* ============ MAIN PAGE ============ */
+.main-page {
+  padding: 20px;
+  padding-bottom: 40px;
+  position: relative;
+  z-index: 1;
+}
+
+/* Main Card Container */
+.main-card {
+  max-width: 420px;
+  width: 100%;
+  background: var(--cream);
+  border-radius: 35px;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 
+    0 25px 80px rgba(0, 0, 0, 0.5),
+    0 0 0 1px rgba(212, 175, 55, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.5);
+}
+
+/* Golden Frame */
+.golden-frame {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  right: 12px;
+  bottom: 12px;
+  border: 2px solid var(--gold);
+  border-radius: 28px;
+  pointer-events: none;
+  z-index: 10;
+}
+
+.golden-frame::before,
+.golden-frame::after {
+  content: '';
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  border: 2px solid var(--gold);
+}
+
+.golden-frame::before {
+  top: -2px;
+  left: -2px;
+  border-right: none;
+  border-bottom: none;
+  border-top-left-radius: 10px;
+}
+
+.golden-frame::after {
+  bottom: -2px;
+  right: -2px;
+  border-left: none;
+  border-top: none;
+  border-bottom-right-radius: 10px;
+}
+
+/* Corner Ornaments */
+.corner-ornament {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  z-index: 11;
+  color: var(--gold);
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.corner-tl { top: 20px; left: 20px; }
+.corner-tr { top: 20px; right: 20px; }
+.corner-bl { bottom: 20px; left: 20px; }
+.corner-br { bottom: 20px; right: 20px; }
+
+/* ============ CARD HEADER ============ */
+.card-header {
+  background: linear-gradient(180deg, var(--green-main) 0%, var(--green-dark) 100%);
+  padding: 45px 30px 55px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.card-header::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Ccircle cx='50' cy='50' r='40' fill='none' stroke='rgba(212,175,55,0.1)' stroke-width='0.5'/%3E%3C/svg%3E");
+  pointer-events: none;
+}
+
+.card-header::after {
+  content: '';
+  position: absolute;
+  bottom: -25px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 50px;
+  height: 50px;
+  background: var(--cream);
+  border-radius: 50%;
+}
+
+/* Moon & Star */
+.moon-star {
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 20px;
+  background: linear-gradient(135deg, var(--gold) 0%, var(--gold-light) 50%, var(--gold) 100%);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.2rem;
+  box-shadow: 
+    0 8px 25px rgba(212, 175, 55, 0.4),
+    inset 0 2px 4px rgba(255, 255, 255, 0.3);
+  position: relative;
+  z-index: 1;
+}
+
+/* Bismillah */
+.bismillah-container {
+  position: relative;
+  z-index: 1;
+}
+
+.bismillah-arabic {
+  font-family: 'Amiri Quran', serif;
+  font-size: 2rem;
+  color: var(--gold);
+  margin-bottom: 12px;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  line-height: 1.6;
+}
+
+.bismillah-urdu {
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.6;
+}
+
+/* ============ CARD BODY ============ */
+.card-body {
+  padding: 50px 28px 35px;
+  position: relative;
+  z-index: 1;
+}
+
+/* Invitation Text */
+.invitation-text {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.invitation-line {
+  font-size: 1.1rem;
+  color: #555;
+  line-height: 2.2;
+  margin-bottom: 5px;
+}
+
+.invitation-highlight {
+  font-size: 1.25rem;
+  color: var(--green-dark);
+  font-weight: 600;
+}
+
+/* Decorative Divider */
+.divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin: 25px 0;
+}
+
+.divider-line {
+  width: 60px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+}
+
+.divider-icon {
+  color: var(--gold);
+  font-size: 1rem;
+}
+
+/* ============ NAMES SECTION ============ */
+.names-section {
+  background: linear-gradient(135deg, rgba(26, 92, 64, 0.06) 0%, rgba(212, 175, 55, 0.06) 100%);
+  border: 2px solid rgba(212, 175, 55, 0.25);
+  border-radius: 25px;
+  padding: 30px 20px;
+  margin-bottom: 30px;
+  text-align: center;
+  position: relative;
+}
+
+.names-section::before {
+  content: '✦';
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--cream);
+  padding: 0 15px;
+  color: var(--gold);
+  font-size: 1rem;
+}
+
+.couple-label {
+  font-size: 0.9rem;
+  color: #888;
+  margin-bottom: 20px;
+}
+
+.name-row {
+  margin-bottom: 15px;
+}
+
+.name-label {
+  font-size: 0.85rem;
+  color: var(--gold-dark);
+  margin-bottom: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.bride-name {
+  font-size: 2.3rem;
+  color: var(--green-dark);
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.heart-divider {
+  font-size: 1.8rem;
+  color: var(--red);
+  margin: 15px 0;
+}
+
+.groom-name {
+  font-size: 2.3rem;
+  color: var(--green-dark);
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+/* ============ HOST SECTION ============ */
+.host-section {
+  background: rgba(26, 92, 64, 0.04);
+  border-radius: 15px;
+  padding: 20px;
+  text-align: center;
+  margin-bottom: 30px;
+  border: 1px solid rgba(26, 92, 64, 0.1);
+}
+
+.host-label {
+  font-size: 0.9rem;
+  color: #777;
+  margin-bottom: 8px;
+}
+
+.host-name {
+  font-size: 1.6rem;
+  color: var(--green-dark);
+  font-weight: 700;
+}
+
+/* ============ EVENTS BUTTONS ============ */
+.events-section {
+  margin-bottom: 25px;
+}
+
+.events-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  font-size: 1.1rem;
+  color: var(--green-dark);
+}
+
+.events-header-icon {
+  color: var(--gold);
+}
+
+.event-btn {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: 18px 20px;
+  margin-bottom: 12px;
+  border: none;
+  border-radius: 18px;
+  cursor: pointer;
+  font-family: inherit;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  text-align: right;
+  direction: rtl;
+  position: relative;
+  overflow: hidden;
+}
+
+.event-btn:active {
+  transform: scale(0.98);
+}
+
+/* Mehndi Button */
+.btn-mehndi {
+  background: linear-gradient(135deg, #fff8f2 0%, #ffefe3 100%);
+  border: 2px solid rgba(211, 84, 0, 0.2);
+  box-shadow: 0 4px 15px rgba(211, 84, 0, 0.1);
+}
+
+.btn-mehndi:hover {
+  box-shadow: 0 6px 20px rgba(211, 84, 0, 0.2);
+}
+
+/* Barat Button */
+.btn-barat {
+  background: linear-gradient(135deg, #f2f9f5 0%, #e3f2eb 100%);
+  border: 2px solid rgba(26, 92, 64, 0.2);
+  box-shadow: 0 4px 15px rgba(26, 92, 64, 0.1);
+}
+
+.btn-barat:hover {
+  box-shadow: 0 6px 20px rgba(26, 92, 64, 0.2);
+}
+
+/* Walima Button */
+.btn-walima {
+  background: linear-gradient(135deg, #fffef5 0%, #fff8e3 100%);
+  border: 2px solid rgba(212, 175, 55, 0.25);
+  box-shadow: 0 4px 15px rgba(212, 175, 55, 0.1);
+}
+
+.btn-walima:hover {
+  box-shadow: 0 6px 20px rgba(212, 175, 55, 0.2);
+}
+
+.event-btn-icon {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  margin-left: 15px;
+  flex-shrink: 0;
+}
+
+.btn-mehndi .event-btn-icon {
+  background: linear-gradient(135deg, var(--orange) 0%, var(--orange-light) 100%);
+  box-shadow: 0 4px 12px rgba(211, 84, 0, 0.3);
+}
+
+.btn-barat .event-btn-icon {
+  background: linear-gradient(135deg, var(--green-main) 0%, var(--green-light) 100%);
+  box-shadow: 0 4px 12px rgba(26, 92, 64, 0.3);
+}
+
+.btn-walima .event-btn-icon {
+  background: linear-gradient(135deg, var(--gold) 0%, var(--gold-light) 100%);
+  box-shadow: 0 4px 12px rgba(212, 175, 55, 0.3);
+}
+
+.event-btn-content {
+  flex: 1;
+}
+
+.event-btn-title {
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin-bottom: 3px;
+}
+
+.btn-mehndi .event-btn-title { color: var(--orange); }
+.btn-barat .event-btn-title { color: var(--green-dark); }
+.btn-walima .event-btn-title { color: var(--gold-dark); }
+
+.event-btn-subtitle {
+  font-size: 0.85rem;
+  color: #888;
+}
+
+.event-btn-arrow {
+  font-size: 1.4rem;
+  color: #ccc;
+  margin-right: 10px;
+}
+
+/* ============ CONTACT PREVIEW ============ */
+.contact-preview {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 18px 25px;
+  background: linear-gradient(135deg, var(--green-main) 0%, var(--green-dark) 100%);
+  border-radius: 18px;
+  color: #fff;
+  text-decoration: none;
+  margin-bottom: 25px;
+  box-shadow: 0 6px 20px rgba(26, 92, 64, 0.3);
+}
+
+.contact-preview:active {
+  transform: scale(0.98);
+}
+
+.contact-icon {
+  width: 45px;
+  height: 45px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+}
+
+.contact-info {
+  text-align: center;
+}
+
+.contact-label {
+  font-size: 0.85rem;
+  opacity: 0.85;
+  margin-bottom: 3px;
+}
+
+.contact-number {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--gold-light);
+  letter-spacing: 1px;
+}
+
+/* ============ DUA SECTION ============ */
+.dua-section {
+  text-align: center;
+  padding: 20px;
+  background: linear-gradient(135deg, rgba(139, 26, 50, 0.04) 0%, rgba(212, 175, 55, 0.04) 100%);
+  border-radius: 18px;
+  border: 1px dashed rgba(139, 26, 50, 0.15);
+  margin-bottom: 20px;
+}
+
+.dua-icon {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+.dua-text {
+  font-size: 1rem;
+  color: #666;
+  line-height: 2;
+}
+
+/* ============ CARD FOOTER ============ */
+.card-footer {
+  text-align: center;
+  padding-top: 20px;
+  border-top: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+.footer-text {
+  font-size: 0.95rem;
+  color: #777;
+  line-height: 1.8;
+  margin-bottom: 15px;
+}
+
+.footer-salam {
+  font-size: 1.4rem;
+  color: var(--green-dark);
+  font-weight: 600;
+}
+
+/* ============ EVENT PAGES ============ */
+.event-page {
+  padding: 20px;
+  padding-bottom: 40px;
+  position: relative;
+  z-index: 1;
+}
+
+/* Back Button */
+.back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 24px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 30px;
+  color: #fff;
+  font-family: inherit;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: background 0.2s ease;
+}
+
+.back-btn:active {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.back-icon {
+  font-size: 1.2rem;
+}
+
+/* Event Card */
+.event-card {
+  max-width: 420px;
+  width: 100%;
+  margin: 0 auto;
+  background: var(--cream);
+  border-radius: 35px;
+  overflow: hidden;
+  box-shadow: 0 25px 80px rgba(0, 0, 0, 0.4);
+}
+
+/* Event Header */
+.event-header {
+  padding: 40px 25px 50px;
+  text-align: center;
+  position: relative;
+}
+
+.event-header::after {
+  content: '';
+  position: absolute;
+  bottom: -20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 40px;
+  height: 40px;
+  background: var(--cream);
+  border-radius: 50%;
+}
+
+/* Mehndi Header */
+.mehndi-header {
+  background: linear-gradient(180deg, var(--orange) 0%, #c0392b 100%);
+}
+
+/* Barat Header */
+.barat-header {
+  background: linear-gradient(180deg, var(--green-main) 0%, var(--green-dark) 100%);
+}
+
+/* Walima Header */
+.walima-header {
+  background: linear-gradient(180deg, var(--gold) 0%, var(--gold-dark) 100%);
+}
+
+.event-icon-large {
+  width: 90px;
+  height: 90px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.8rem;
+  margin: 0 auto 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.event-title-main {
+  font-size: 2.8rem;
+  color: #fff;
+  font-weight: 700;
+  margin-bottom: 8px;
+  text-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);
+}
+
+.event-title-english {
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.9);
+  letter-spacing: 2px;
+}
+
+/* Event Body */
+.event-body {
+  padding: 45px 25px 30px;
+}
+
+/* Event Names */
+.event-names-box {
+  background: linear-gradient(135deg, rgba(26, 92, 64, 0.05) 0%, rgba(212, 175, 55, 0.05) 100%);
+  border: 1px solid rgba(212, 175, 55, 0.2);
+  border-radius: 20px;
+  padding: 25px 20px;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.event-names-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.event-name {
+  font-size: 1.6rem;
+  color: var(--green-dark);
+  font-weight: 700;
+}
+
+.event-heart {
+  font-size: 1.4rem;
+  color: var(--red);
+}
+
+/* Details Cards */
+.details-container {
+  margin-bottom: 25px;
+}
+
+.detail-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.detail-card {
+  background: #fff;
+  border-radius: 18px;
+  padding: 22px 15px;
+  text-align: center;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+  border: 1px solid #f0f0f0;
+}
+
+.detail-card.full {
+  grid-column: 1 / -1;
+}
+
+.detail-emoji {
+  font-size: 2rem;
+  margin-bottom: 12px;
+  display: block;
+}
+
+.detail-label {
+  font-size: 0.8rem;
+  color: #999;
+  margin-bottom: 6px;
+}
+
+.detail-value {
+  font-size: 1.15rem;
+  color: #333;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.detail-value-sub {
+  font-size: 0.9rem;
+  color: #666;
+  margin-top: 4px;
+}
+
+/* Special Notes */
+.special-note {
+  padding: 20px;
+  border-radius: 18px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.note-mehndi {
+  background: linear-gradient(135deg, rgba(211, 84, 0, 0.06) 0%, rgba(230, 126, 34, 0.04) 100%);
+  border: 1px dashed rgba(211, 84, 0, 0.2);
+}
+
+.note-barat {
+  background: linear-gradient(135deg, rgba(26, 92, 64, 0.06) 0%, rgba(45, 122, 90, 0.04) 100%);
+  border: 1px dashed rgba(26, 92, 64, 0.2);
+}
+
+.note-walima {
+  background: linear-gradient(135deg, rgba(212, 175, 55, 0.08) 0%, rgba(244, 228, 166, 0.04) 100%);
+  border: 1px dashed rgba(212, 175, 55, 0.3);
+}
+
+.note-icon {
+  font-size: 1.6rem;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.note-text {
+  font-size: 1rem;
+  line-height: 1.9;
+}
+
+.note-mehndi .note-text { color: var(--orange); }
+.note-barat .note-text { color: var(--green-dark); }
+.note-walima .note-text { color: var(--gold-dark); }
+
+/* Event Dua */
+.event-dua {
+  text-align: center;
+  padding: 22px;
+  background: linear-gradient(135deg, rgba(139, 26, 50, 0.04) 0%, rgba(212, 175, 55, 0.04) 100%);
+  border-radius: 18px;
+  border: 1px dashed rgba(139, 26, 50, 0.12);
+  margin-bottom: 25px;
+}
+
+.event-dua-icon {
+  font-size: 1.6rem;
+  margin-bottom: 10px;
+}
+
+.event-dua-text {
+  font-size: 1rem;
+  color: #666;
+  line-height: 2;
+}
+
+/* Event Contact */
+.event-contact {
+  background: linear-gradient(135deg, var(--green-main) 0%, var(--green-dark) 100%);
+  border-radius: 22px;
+  padding: 30px 25px;
+  text-align: center;
+  color: #fff;
+}
+
+.event-contact-label {
+  font-size: 0.95rem;
+  opacity: 0.85;
+  margin-bottom: 8px;
+}
+
+.event-contact-name {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--gold-light);
+  margin-bottom: 18px;
+}
+
+.call-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 15px 35px;
+  background: var(--gold);
+  color: var(--green-dark);
+  text-decoration: none;
+  border-radius: 30px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  box-shadow: 0 6px 20px rgba(212, 175, 55, 0.4);
+}
+
+.call-btn:active {
+  transform: scale(0.98);
+}
+
+/* ============ NEXT EVENT BUTTON ============ */
+.next-event-section {
+  margin-top: 25px;
+  padding-top: 25px;
+  border-top: 2px dashed rgba(212, 175, 55, 0.2);
+}
+
+.next-event-label {
+  text-align: center;
+  font-size: 0.95rem;
+  color: #888;
+  margin-bottom: 15px;
+}
+
+.next-event-btn {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: 18px 20px;
+  border: none;
+  border-radius: 18px;
+  cursor: pointer;
+  font-family: inherit;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  text-align: right;
+  direction: rtl;
+  position: relative;
+  overflow: hidden;
+}
+
+.next-event-btn:active {
+  transform: scale(0.98);
+}
+
+.next-event-btn .event-btn-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  margin-left: 15px;
+  flex-shrink: 0;
+}
+
+.next-event-btn .event-btn-content {
+  flex: 1;
+}
+
+.next-event-btn .event-btn-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 3px;
+}
+
+.next-event-btn .event-btn-subtitle {
+  font-size: 0.8rem;
+  color: #888;
+}
+
+.next-event-btn .event-btn-arrow {
+  font-size: 1.4rem;
+  margin-right: 10px;
+}
+
+/* Next Event Button Styles - Barat */
+.next-btn-barat {
+  background: linear-gradient(135deg, #f2f9f5 0%, #e3f2eb 100%);
+  border: 2px solid rgba(26, 92, 64, 0.2);
+  box-shadow: 0 4px 15px rgba(26, 92, 64, 0.1);
+}
+
+.next-btn-barat .event-btn-icon {
+  background: linear-gradient(135deg, var(--green-main) 0%, var(--green-light) 100%);
+  box-shadow: 0 4px 12px rgba(26, 92, 64, 0.3);
+}
+
+.next-btn-barat .event-btn-title {
+  color: var(--green-dark);
+}
+
+.next-btn-barat .event-btn-arrow {
+  color: var(--green-main);
+}
+
+/* Next Event Button Styles - Walima */
+.next-btn-walima {
+  background: linear-gradient(135deg, #fffef5 0%, #fff8e3 100%);
+  border: 2px solid rgba(212, 175, 55, 0.25);
+  box-shadow: 0 4px 15px rgba(212, 175, 55, 0.1);
+}
+
+.next-btn-walima .event-btn-icon {
+  background: linear-gradient(135deg, var(--gold) 0%, var(--gold-light) 100%);
+  box-shadow: 0 4px 12px rgba(212, 175, 55, 0.3);
+}
+
+.next-btn-walima .event-btn-title {
+  color: var(--gold-dark);
+}
+
+.next-btn-walima .event-btn-arrow {
+  color: var(--gold);
+}
+
+/* Event Footer */
+.event-footer {
+  text-align: center;
+  padding-top: 25px;
+  margin-top: 25px;
+  border-top: 1px dashed rgba(212, 175, 55, 0.2);
+}
+
+.event-footer-text {
+  font-size: 0.95rem;
+  color: #777;
+  line-height: 1.9;
+  margin-bottom: 12px;
+}
+
+.event-footer-salam {
+  font-size: 1.3rem;
+  color: var(--green-dark);
+  font-weight: 600;
+}
+
+/* ============ QURANIC VERSE ============ */
+.quran-verse {
+  background: linear-gradient(135deg, rgba(26, 92, 64, 0.04) 0%, rgba(212, 175, 55, 0.04) 100%);
+  border-radius: 18px;
+  padding: 25px 20px;
+  text-align: center;
+  margin-bottom: 25px;
+  border: 1px solid rgba(212, 175, 55, 0.15);
+}
+
+.verse-arabic {
+  font-family: 'Amiri Quran', serif;
+  font-size: 1.25rem;
+  color: var(--green-dark);
+  line-height: 2.2;
+  margin-bottom: 15px;
+}
+
+.verse-translation {
+  font-size: 0.9rem;
+  color: #666;
+  line-height: 1.9;
+}
+
+.verse-reference {
+  font-size: 0.8rem;
+  color: var(--gold-dark);
+  margin-top: 10px;
+}
+
+/* ============ RESPONSIVE ============ */
+@media (max-width: 400px) {
+  .main-card, .event-card { border-radius: 28px; }
+  .card-header { padding: 35px 20px 45px; }
+  .card-body { padding: 40px 20px 30px; }
+  .bismillah-arabic { font-size: 1.7rem; }
+  .bride-name, .groom-name { font-size: 1.9rem; }
+  .event-btn { padding: 15px; }
+  .event-btn-icon { width: 48px; height: 48px; font-size: 1.4rem; }
+  .event-btn-title { font-size: 1.2rem; }
+  .event-title-main { font-size: 2.3rem; }
+  .event-name { font-size: 1.4rem; }
+  .detail-row { gap: 10px; }
+  .detail-card { padding: 18px 12px; }
+  .detail-value { font-size: 1.05rem; }
+  .golden-frame { top: 8px; left: 8px; right: 8px; bottom: 8px; }
+  .corner-ornament { width: 35px; height: 35px; font-size: 0.9rem; }
+  .next-event-btn { padding: 15px; }
+  .next-event-btn .event-btn-icon { width: 45px; height: 45px; font-size: 1.2rem; }
+  .next-event-btn .event-btn-title { font-size: 1.1rem; }
+}
+
+@media (max-width: 350px) {
+  body { font-size: 14px; }
+  .bride-name, .groom-name { font-size: 1.6rem; }
+  .event-title-main { font-size: 2rem; }
+  .contact-number { font-size: 1.1rem; }
+}
+</style>
+</head>
+<body>
+
+<!-- Background -->
+<div class="bg-pattern"></div>
+<div class="islamic-pattern"></div>
+
+<!-- ===================== MAIN PAGE ===================== -->
+<div class="page main-page active" id="mainPage">
+  <div class="main-card">
+    
+    <!-- Golden Frame -->
+    <div class="golden-frame"></div>
+    
+    <!-- Corner Ornaments -->
+    <div class="corner-ornament corner-tl">✦</div>
+    <div class="corner-ornament corner-tr">✦</div>
+    <div class="corner-ornament corner-bl">✦</div>
+    <div class="corner-ornament corner-br">✦</div>
+    
+    <!-- Header -->
+    <div class="card-header">
+      <div class="moon-star">☪️</div>
+      <div class="bismillah-container">
+        <div class="bismillah-arabic">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ</div>
+        <div class="bismillah-urdu">شروع اللہ کے نام سے جو بڑا مہربان نہایت رحم والا ہے</div>
+      </div>
+    </div>
+    
+    <!-- Body -->
+    <div class="card-body">
+      
+      <!-- Invitation Text -->
+      <div class="invitation-text">
+        <div class="invitation-line">اللہ تعالیٰ کے فضل و کرم سے</div>
+        <div class="invitation-highlight">✨ شادی کی تقریب میں ✨</div>
+        <div class="invitation-line">آپ کو بچوں سمیت تشریف آوری کی دعوت دی جاتی ہے</div>
+      </div>
+      
+      <!-- Divider -->
+      <div class="divider">
+        <div class="divider-line"></div>
+        <div class="divider-icon">❀</div>
+        <div class="divider-line"></div>
+      </div>
+      
+      <!-- Names Section -->
+      <div class="names-section">
+        <div class="couple-label">✨ خوش نصیب جوڑا ✨</div>
+        
+        <div class="name-row">
+          <div class="name-label"><span>👰</span> دلہن</div>
+          <div class="bride-name">ولیجہ بہار</div>
+        </div>
+        
+        <div class="heart-divider">❤️</div>
+        
+        <div class="name-row">
+          <div class="name-label"><span>🤵</span> دولہا</div>
+          <div class="groom-name">احمد فیاض</div>
+        </div>
+      </div>
+      
+      <!-- Host Section -->
+      <div class="host-section">
+        <div class="host-label">از طرف</div>
+        <div class="host-name">جناب قیصر مقصود صاحب</div>
+      </div>
+      
+      <!-- Divider -->
+      <div class="divider">
+        <div class="divider-line"></div>
+        <div class="divider-icon">✦</div>
+        <div class="divider-line"></div>
+      </div>
+      
+      <!-- Events Section -->
+      <div class="events-section">
+        <div class="events-header">
+          <span class="events-header-icon">📅</span>
+          <span>تقریبات کی تفصیل</span>
+          <span class="events-header-icon">📅</span>
+        </div>
+        
+        <!-- Mehndi Button -->
+        <button class="event-btn btn-mehndi" onclick="showPage('mehndiPage')">
+          <div class="event-btn-icon">🎨</div>
+          <div class="event-btn-content">
+            <div class="event-btn-title">مہندی</div>
+            <div class="event-btn-subtitle">تفصیلات کے لیے ٹچ کریں</div>
+          </div>
+          <span class="event-btn-arrow">←</span>
+        </button>
+        
+        <!-- Barat Button -->
+        <button class="event-btn btn-barat" onclick="showPage('baratPage')">
+          <div class="event-btn-icon">💍</div>
+          <div class="event-btn-content">
+            <div class="event-btn-title">بارات / نکاح</div>
+            <div class="event-btn-subtitle">تفصیلات کے لیے ٹچ کریں</div>
+          </div>
+          <span class="event-btn-arrow">←</span>
+        </button>
+        
+        <!-- Walima Button -->
+        <button class="event-btn btn-walima" onclick="showPage('walimaPage')">
+          <div class="event-btn-icon">🍽️</div>
+          <div class="event-btn-content">
+            <div class="event-btn-title">ولیمہ</div>
+            <div class="event-btn-subtitle">تفصیلات کے لیے ٹچ کریں</div>
+          </div>
+          <span class="event-btn-arrow">←</span>
+        </button>
+      </div>
+      
+      <!-- Contact Preview -->
+      <a href="tel:03495589669" class="contact-preview">
+        <div class="contact-icon">📞</div>
+        <div class="contact-info">
+          <div class="contact-label">رابطہ کے لیے</div>
+          <div class="contact-number">0349-5589669</div>
+        </div>
+      </a>
+      
+      <!-- Dua Section -->
+      <div class="dua-section">
+        <div class="dua-icon">🤲</div>
+        <div class="dua-text">
+          آپ سے التماس ہے کہ دونوں خاندانوں کو
+          <br>
+          اپنی دعاؤں میں ضرور یاد رکھیں
+        </div>
+      </div>
+      
+      <!-- Footer -->
+      <div class="card-footer">
+        <div class="footer-text">
+          آپ کی تشریف آوری ہمارے لیے باعث سعادت ہوگی
+        </div>
+        <div class="footer-salam">💕 والسلام 💕</div>
+      </div>
+      
+    </div>
+  </div>
+</div>
+
+<!-- ===================== MEHNDI PAGE ===================== -->
+<div class="page event-page" id="mehndiPage">
+  
+  <button class="back-btn" onclick="showPage('mainPage')">
+    <span class="back-icon">→</span>
+    <span>واپس جائیں</span>
+  </button>
+  
+  <div class="event-card">
+    
+    <!-- Header -->
+    <div class="event-header mehndi-header">
+      <div class="event-icon-large">🎨</div>
+      <div class="event-title-main">مہندی</div>
+      <div class="event-title-english">MEHNDI FUNCTION</div>
+    </div>
+    
+    <!-- Body -->
+    <div class="event-body">
+      
+      <!-- Quran Verse -->
+      <div class="quran-verse">
+        <div class="verse-arabic">وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا</div>
+        <div class="verse-translation">اور اس کی نشانیوں میں سے ہے کہ اس نے تمہارے لیے تمہاری ہی جنس سے جوڑے پیدا کیے</div>
+        <div class="verse-reference">— سورۃ الروم: 21</div>
+      </div>
+      
+      <!-- Names -->
+      <div class="event-names-box">
+        <div class="event-names-row">
+          <span class="event-name">ولیجہ بہار</span>
+          <span class="event-heart">❤️</span>
+          <span class="event-name">احمد فیاض</span>
+        </div>
+      </div>
+      
+      <!-- Details -->
+      <div class="details-container">
+        <div class="detail-row">
+          <div class="detail-card">
+            <span class="detail-emoji">📅</span>
+            <div class="detail-label">تاریخ</div>
+            <div class="detail-value">22 مارچ 2025ء</div>
+          </div>
+          <div class="detail-card">
+            <span class="detail-emoji">📆</span>
+            <div class="detail-label">دن</div>
+            <div class="detail-value">اتوار</div>
+            <div class="detail-value-sub">Sunday</div>
+          </div>
+        </div>
+        <div class="detail-row">
+          <div class="detail-card">
+            <span class="detail-emoji">🕖</span>
+            <div class="detail-label">وقت</div>
+            <div class="detail-value">رات 7:00 بجے</div>
+            <div class="detail-value-sub">7:00 PM</div>
+          </div>
+          <div class="detail-card">
+            <span class="detail-emoji">📍</span>
+            <div class="detail-label">مقام</div>
+            <div class="detail-value">سوہنی پیلس</div>
+            <div class="detail-value-sub">ضفروال</div>
+          </div>
+        </div>
+        <div class="detail-row">
+          <div class="detail-card full">
+            <span class="detail-emoji">🏛️</span>
+            <div class="detail-label">ہال کا مکمل پتہ</div>
+            <div class="detail-value">سوہنی پیلس، ضفروال</div>
+            <div class="detail-value-sub">Sohni Palace, Zafarwal</div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Special Note -->
+      <div class="special-note note-mehndi">
+        <span class="note-icon">🎉</span>
+        <div class="note-text">
+          مہندی کی محفل میں خوشیوں کا رنگ
+          <br>
+          آپ کی شرکت سے اور بھی نکھرے گا
+        </div>
+      </div>
+      
+      <!-- Dua -->
+      <div class="event-dua">
+        <div class="event-dua-icon">🤲</div>
+        <div class="event-dua-text">
+          آپ سے گزارش ہے کہ اس خوشی کے موقع پر
+          <br>
+          ضرور تشریف لائیں اور دعاؤں میں یاد رکھیں
+        </div>
+      </div>
+      
+      <!-- Contact -->
+      <div class="event-contact">
+        <div class="event-contact-label">رابطہ کے لیے</div>
+        <div class="event-contact-name">جناب قیصر مقصود صاحب</div>
+        <a href="tel:03495589669" class="call-btn">
+          <span>📞</span>
+          <span>0349-5589669</span>
+        </a>
+      </div>
+      
+      <!-- Next Event Button -->
+      <div class="next-event-section">
+        <div class="next-event-label">اگلی تقریب دیکھیں</div>
+        <button class="next-event-btn next-btn-barat" onclick="showPage('baratPage')">
+          <div class="event-btn-icon">💍</div>
+          <div class="event-btn-content">
+            <div class="event-btn-title">بارات / نکاح</div>
+            <div class="event-btn-subtitle">23 مارچ • شام 5 بجے</div>
+          </div>
+          <span class="event-btn-arrow">←</span>
+        </button>
+      </div>
+      
+      <!-- Footer -->
+      <div class="event-footer">
+        <div class="event-footer-text">
+          آپ کی تشریف آوری سے ہماری خوشیاں دوبالا ہوں گی
+        </div>
+        <div class="event-footer-salam">جزاک اللہ خیراً 💕</div>
+      </div>
+      
+    </div>
+  </div>
+</div>
+
+<!-- ===================== BARAT PAGE ===================== -->
+<div class="page event-page" id="baratPage">
+  
+  <button class="back-btn" onclick="showPage('mainPage')">
+    <span class="back-icon">→</span>
+    <span>واپس جائیں</span>
+  </button>
+  
+  <div class="event-card">
+    
+    <!-- Header -->
+    <div class="event-header barat-header">
+      <div class="event-icon-large">💍</div>
+      <div class="event-title-main">بارات / نکاح</div>
+      <div class="event-title-english">BARAT / NIKAH</div>
+    </div>
+    
+    <!-- Body -->
+    <div class="event-body">
+      
+      <!-- Quran Verse -->
+      <div class="quran-verse">
+        <div class="verse-arabic">وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً</div>
+        <div class="verse-translation">اور تمہارے درمیان محبت اور رحمت پیدا کر دی</div>
+        <div class="verse-reference">— سورۃ الروم: 21</div>
+      </div>
+      
+      <!-- Names -->
+      <div class="event-names-box">
+        <div class="event-names-row">
+          <span class="event-name">ولیجہ بہار</span>
+          <span class="event-heart">❤️</span>
+          <span class="event-name">احمد فیاض</span>
+        </div>
+      </div>
+      
+      <!-- Details -->
+      <div class="details-container">
+        <div class="detail-row">
+          <div class="detail-card">
+            <span class="detail-emoji">📅</span>
+            <div class="detail-label">تاریخ</div>
+            <div class="detail-value">23 مارچ 2025ء</div>
+          </div>
+          <div class="detail-card">
+            <span class="detail-emoji">📆</span>
+            <div class="detail-label">دن</div>
+            <div class="detail-value">پیر</div>
+            <div class="detail-value-sub">Monday</div>
+          </div>
+        </div>
+        <div class="detail-row">
+          <div class="detail-card">
+            <span class="detail-emoji">🕔</span>
+            <div class="detail-label">وقت</div>
+            <div class="detail-value">شام 5:00 بجے</div>
+            <div class="detail-value-sub">5:00 PM</div>
+          </div>
+          <div class="detail-card">
+            <span class="detail-emoji">📍</span>
+            <div class="detail-label">مقام</div>
+            <div class="detail-value">سوہنی پیلس</div>
+            <div class="detail-value-sub">ضفروال</div>
+          </div>
+        </div>
+        <div class="detail-row">
+          <div class="detail-card full">
+            <span class="detail-emoji">🏛️</span>
+            <div class="detail-label">ہال کا مکمل پتہ</div>
+            <div class="detail-value">سوہنی پیلس، ضفروال</div>
+            <div class="detail-value-sub">Sohni Palace, Zafarwal</div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Special Note -->
+      <div class="special-note note-barat">
+        <span class="note-icon">💍</span>
+        <div class="note-text">
+          نکاح کی مقدس تقریب
+          <br>
+          آپ کی موجودگی اور دعائیں ہمارے لیے
+          <br>
+          باعث سعادت اور برکت ہوں گی
+        </div>
+      </div>
+      
+      <!-- Dua -->
+      <div class="event-dua">
+        <div class="event-dua-icon">🤲</div>
+        <div class="event-dua-text">
+          اللہ تعالیٰ اس مقدس بندھن کو
+          <br>
+          قیامت تک قائم و دائم رکھے۔ آمین
+        </div>
+      </div>
+      
+      <!-- Contact -->
+      <div class="event-contact">
+        <div class="event-contact-label">رابطہ کے لیے</div>
+        <div class="event-contact-name">جناب قیصر مقصود صاحب</div>
+        <a href="tel:03495589669" class="call-btn">
+          <span>📞</span>
+          <span>0349-5589669</span>
+        </a>
+      </div>
+      
+      <!-- Next Event Button -->
+      <div class="next-event-section">
+        <div class="next-event-label">اگلی تقریب دیکھیں</div>
+        <button class="next-event-btn next-btn-walima" onclick="showPage('walimaPage')">
+          <div class="event-btn-icon">🍽️</div>
+          <div class="event-btn-content">
+            <div class="event-btn-title">ولیمہ</div>
+            <div class="event-btn-subtitle">24 مارچ • رات 7 بجے</div>
+          </div>
+          <span class="event-btn-arrow">←</span>
+        </button>
+      </div>
+      
+      <!-- Footer -->
+      <div class="event-footer">
+        <div class="event-footer-text">
+          آپ کی تشریف آوری سے ہماری خوشیاں دوبالا ہوں گی
+        </div>
+        <div class="event-footer-salam">جزاک اللہ خیراً 💕</div>
+      </div>
+      
+    </div>
+  </div>
+</div>
+
+<!-- ===================== WALIMA PAGE ===================== -->
+<div class="page event-page" id="walimaPage">
+  
+  <button class="back-btn" onclick="showPage('mainPage')">
+    <span class="back-icon">→</span>
+    <span>واپس جائیں</span>
+  </button>
+  
+  <div class="event-card">
+    
+    <!-- Header -->
+    <div class="event-header walima-header">
+      <div class="event-icon-large">🍽️</div>
+      <div class="event-title-main">ولیمہ</div>
+      <div class="event-title-english">WALIMA</div>
+    </div>
+    
+    <!-- Body -->
+    <div class="event-body">
+      
+      <!-- Quran Verse -->
+      <div class="quran-verse">
+        <div class="verse-arabic">إِنَّ ذٰلِكَ لَآيَاتٍ لِّقَوْمٍ يَتَفَكَّرُونَ</div>
+        <div class="verse-translation">بے شک اس میں نشانیاں ہیں ان لوگوں کے لیے جو غور و فکر کرتے ہیں</div>
+        <div class="verse-reference">— سورۃ الروم: 21</div>
+      </div>
+      
+      <!-- Names -->
+      <div class="event-names-box">
+        <div class="event-names-row">
+          <span class="event-name">ولیجہ بہار</span>
+          <span class="event-heart">❤️</span>
+          <span class="event-name">احمد فیاض</span>
+        </div>
+      </div>
+      
+      <!-- Details -->
+      <div class="details-container">
+        <div class="detail-row">
+          <div class="detail-card">
+            <span class="detail-emoji">📅</span>
+            <div class="detail-label">تاریخ</div>
+            <div class="detail-value">24 مارچ 2025ء</div>
+          </div>
+          <div class="detail-card">
+            <span class="detail-emoji">📆</span>
+            <div class="detail-label">دن</div>
+            <div class="detail-value">منگل</div>
+            <div class="detail-value-sub">Tuesday</div>
+          </div>
+        </div>
+        <div class="detail-row">
+          <div class="detail-card">
+            <span class="detail-emoji">🕖</span>
+            <div class="detail-label">وقت</div>
+            <div class="detail-value">رات 7:00 بجے</div>
+            <div class="detail-value-sub">7:00 PM</div>
+          </div>
+          <div class="detail-card">
+            <span class="detail-emoji">📍</span>
+            <div class="detail-label">مقام</div>
+            <div class="detail-value">سوہنی پیلس</div>
+            <div class="detail-value-sub">ضفروال</div>
+          </div>
+        </div>
+        <div class="detail-row">
+          <div class="detail-card full">
+            <span class="detail-emoji">🏛️</span>
+            <div class="detail-label">ہال کا مکمل پتہ</div>
+            <div class="detail-value">سوہنی پیلس، ضفروال</div>
+            <div class="detail-value-sub">Sohni Palace, Zafarwal</div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Special Note -->
+      <div class="special-note note-walima">
+        <span class="note-icon">🍽️</span>
+        <div class="note-text">
+          ولیمہ سنت نبوی ﷺ ہے
+          <br>
+          آپ کی شرکت سے یہ سنت مکمل ہوگی
+          <br>
+          براہ کرم بچوں سمیت ضرور تشریف لائیں
+        </div>
+      </div>
+      
+      <!-- Dua -->
+      <div class="event-dua">
+        <div class="event-dua-icon">🤲</div>
+        <div class="event-dua-text">
+          اللہ تعالیٰ نئے جوڑے کو صحت، خوشی
+          <br>
+          اور برکت سے نوازے۔ آمین یا رب العالمین
+        </div>
+      </div>
+      
+      <!-- Contact -->
+      <div class="event-contact">
+        <div class="event-contact-label">رابطہ کے لیے</div>
+        <div class="event-contact-name">جناب قیصر مقصود صاحب</div>
+        <a href="tel:03495589669" class="call-btn">
+          <span>📞</span>
+          <span>0349-5589669</span>
+        </a>
+      </div>
+      
+      <!-- No Next Event Button for Walima (Last Event) -->
+      
+      <!-- Footer -->
+      <div class="event-footer">
+        <div class="event-footer-text">
+          آپ کی تشریف آوری سے ہماری خوشیاں دوبالا ہوں گی
+          <br>
+          ہم آپ کے منتظر رہیں گے
+        </div>
+        <div class="event-footer-salam">جزاک اللہ خیراً 💕</div>
+      </div>
+      
+    </div>
+  </div>
+</div>
+
+<script>
+// Page Navigation
+function showPage(pageId) {
+  // Get all pages
+  const pages = document.querySelectorAll('.page');
+  
+  // Hide all pages
+  pages.forEach(page => {
+    page.classList.remove('active');
+  });
+  
+  // Show target page
+  const targetPage = document.getElementById(pageId);
+  if (targetPage) {
+    targetPage.classList.add('active');
+  }
+  
+  // Scroll to top smoothly
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+// Prevent zoom on double tap (for better mobile experience)
+let lastTap = 0;
+document.addEventListener('touchend', function(event) {
+  const now = Date.now();
+  const DOUBLE_TAP_DELAY = 300;
+  if (now - lastTap < DOUBLE_TAP_DELAY) {
+    event.preventDefault();
+  }
+  lastTap = now;
+}, { passive: false });
+</script>
+
+</body>
+</html>
